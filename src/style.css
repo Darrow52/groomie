@@ -44,8 +44,8 @@
   --font-headings: "Merriweather", ui-serif, Georgia, serif;
 
   /* Text styles */
-  --text-display: 4rem; /* 64px, hero H1 desktop */
-  --text-display--line-height: 4.375rem;
+  --text-display: clamp(2.875rem, 4.45vw, 4rem); /* 46px → 64px, hero H1 desktop */
+  --text-display--line-height: 1.094;
   --text-display--letter-spacing: -0.05rem;
 
   --text-h1: 2.875rem; /* 46px, section titles */
@@ -124,6 +124,7 @@
 
   /* Layout */
   --container-page: 90rem; /* 1440px */
+  --container-hero: min(42.2vw, 37.9375rem);
 
   /* Custom breakpoint: wide (1360px) */
   --breakpoint-wide: 85rem;
